@@ -2,16 +2,16 @@
 
 ## 📌 Project Overview
 
-This project analyzes the Netflix Movies and TV Shows dataset using Python. The objective is to explore the data, clean it, visualize important trends, and extract meaningful business insights.
+This project analyzes the Netflix Movies and TV Shows dataset using Python. The objective is to explore the data, clean it, visualize important trends, and extract meaningful business insights through Exploratory Data Analysis (EDA).
 
 ---
 
 ## 📂 Dataset
 
-- Source: Kaggle
-- File: `netflix_titles.csv`
-- Number of records: 8,807
-- Number of columns: 12
+- **Source:** Kaggle
+- **File:** `netflix_titles.csv`
+- **Records:** 8,807
+- **Columns:** 12
 
 ---
 
@@ -26,22 +26,21 @@ This project analyzes the Netflix Movies and TV Shows dataset using Python. The 
 
 ## 📊 Project Structure
 
-```
+```text
 Netflix-Data-Analysis/
 │
 ├── Data/
 │   └── netflix_titles.csv
 │
-├── Notebook/
+├── notebook/
 │   └── netflix_analysis.ipynb
 │
-├── Images/
-│   ├── movies_vs_tvshows.png
-│   ├── top_countries.png
-│   ├── release_year.png
-│   ├── top_genres.png
-│   ├── top_directors.png
-│   └── ratings.png
+├── images/
+│   ├── Distribution of Movies and TV Shows on Netflix.png
+│   ├── Top 10 Countries on Netflix.png
+│   ├── Number of Netflix Titles Released Each Year.png
+│   ├── Top 10 Directors on Netflix.png
+│   ├── Top 10 Ratings on Netflix.png
 │
 ├── README.md
 └── requirements.txt
@@ -51,13 +50,12 @@ Netflix-Data-Analysis/
 
 ## 📈 Key Insights
 
-- Movies are more common than TV Shows.
-- The United States has the highest number of Netflix titles.
+- Movies are more common than TV Shows on Netflix.
+- The United States has the largest number of Netflix titles.
 - Netflix content increased significantly after 2015.
-- International Movies is the most common genre.
-- Rajiv Chilaka is the most represented director in the dataset.
-- TV-MA is the most common content rating.
-- The average movie duration is approximately 99.6 minutes.
+- Rajiv Chilaka is the director with the most titles in this dataset.
+- TV-MA is the most frequent content rating.
+- The average movie duration is approximately **99.6 minutes**.
 
 ---
 
@@ -65,53 +63,52 @@ Netflix-Data-Analysis/
 
 ### Movies vs TV Shows
 
-![Movies vs TV Shows](Images/movies_vs_tvshows.png)
+![Movies vs TV Shows](images/Distribution%20of%20Movies%20and%20TV%20Shows%20on%20Netflix.png)
 
 ---
 
 ### Top Countries
 
-![Top Countries](Images/top_countries.png)
+![Top Countries](images/Top%2010%20Countries%20on%20Netflix.png)
 
 ---
 
 ### Release Trend
 
-![Release Trend](Images/release_year.png)
-
----
-
-### Top Genres
-
-![Top Genres](Images/top_genres.png)
+![Release Trend](images/Number%20of%20Netflix%20Titles%20Released%20Each%20Year.png)
 
 ---
 
 ### Top Directors
 
-![Top Directors](Images/top_directors.png)
+![Top Directors](images/Top%2010%20Directors%20on%20Netflix.png)
 
 ---
 
 ### Ratings Distribution
 
-![Ratings](Images/ratings.png)
+![Ratings](images/Top%2010%20Ratings%20on%20Netflix.png)
 
 ---
 
 ## 🚀 How to Run
 
 1. Clone this repository.
-2. Install the required libraries:
+
+```bash
+git clone https://github.com/nourhezzi320-cmd/netflix-data-analysis-python.git
+```
+
+2. Install the required libraries.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Open the notebook:
+3. Open the notebook.
 
-```
-Notebook/netflix_analysis.ipynb
+```text
+notebook/netflix_analysis.ipynb
 ```
 
 ---
